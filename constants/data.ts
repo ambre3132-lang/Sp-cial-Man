@@ -16,7 +16,7 @@ export const serviceCategories: ServiceCategory[] = [
   {
     title: "Soin de visage",
     services: [
-      { name: "Gommage + Masque", price: 150 },
+      { name: "Gommage + Masque", price: 200 },
       { name: "Soin classique", price: 300 },
       { name: "Soin medical", price: 400 },
       { name: "Soin Vitamine", price: 500 },
