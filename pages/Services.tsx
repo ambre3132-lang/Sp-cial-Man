@@ -11,7 +11,7 @@ const WhatsAppIcon: React.FC = () => (
 
 const Services: React.FC = () => {
     const { t } = useTranslations();
-    const phoneNumber = "212666678797";
+    const phoneNumber = "212661084999";
 
     const createWhatsAppLink = (serviceName: string) => {
         const message = encodeURIComponent(`Bonjour, je veux réserver ${serviceName}`);
