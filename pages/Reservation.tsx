@@ -8,7 +8,7 @@ const Reservation: React.FC = () => {
   const [phone, setPhone] = useState('');
   const [service, setService] = useState('');
   const [date, setDate] = useState('');
-  const phoneNumber = "212666678797";
+  const phoneNumber = "212661084999";
   
   const allServices = serviceCategories.flatMap(category => category.services.map(s => s.name));
 
