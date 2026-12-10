@@ -12,7 +12,7 @@ const Contact: React.FC = () => {
     const phoneNumber = "+212 666-678797";
     const address = "15 rue fal ouald oumeir talborjte agadir";
     const message = encodeURIComponent("Bonjour, je souhaite prendre contact avec Spécial Man.");
-    const whatsappUrl = `https://wa.me/212666678797?text=${message}`;
+    const whatsappUrl = `https://wa.me/212661084999?text=${message}`;
 
     return (
         <div className="container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-16">
